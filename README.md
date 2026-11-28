@@ -94,6 +94,7 @@ Maintained by [FalseTrail](https://falsetrail.com/). Every link was checked when
 - [Sysdig, EMERALDWHALE](https://sysdig.com/blog/emeraldwhale/) - 15,000 cloud credentials stolen from exposed Git configs.
 - [GitGuardian, The GhostAction campaign](https://blog.gitguardian.com/ghostaction-campaign-3-325-secrets-stolen/) - 3,325 secrets stolen through malicious GitHub workflows.
 - [Nx, s1ngularity postmortem](https://nx.dev/blog/s1ngularity-postmortem) - A supply-chain attack that used AI CLIs to hunt for secrets.
+- [grep.tips, Two million fake secrets, planted in AI prompts, came back used](https://www.grep.tips/articles/dragos-canary-tokens-ai-prompts) - Dragos planted about two million unique canary secrets in AI prompts over five months; prompt data leaked from hosting providers and resellers.
 
 ## Research
 
